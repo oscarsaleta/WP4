@@ -19,9 +19,10 @@
 
 #  WP4, web version of P4 (Polynomial Planar Phase Portraits)
 
-*This project is still in development.*
+> [!IMPORTANT]
+> **This project is discontinued and this repository is archived.** WP4 has been superseded by the original [P4 repository](https://github.com/oscarsaleta/P4), which now provides a native web version.
 
-The aim of this project is to create a web version of <a href="htpps://github.com/oscarsaleta/P4">P4</a> with limited functionality and host it in a public server, in order to make the P4 software available to a wider user base (e.g. for users that do not have Maple).
+The aim of this project was to create a web version of <a href="https://github.com/oscarsaleta/P4">P4</a> with limited functionality and host it in a public server, in order to make the P4 software available to a wider user base (e.g. for users that do not have Maple).
 
 ## Acknowledgements
 
